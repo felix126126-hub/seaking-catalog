@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEAKING FROZEN FOOD SDN. BHD. | B2B 商业冷冻海鲜与肉类批发目录</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      scroll-behavior: smooth;
+    }
+    .ocean-gradient {
+      background: linear-gradient(135deg, #07192f 0%, #0f294a 55%, #163e6c 100%);
+    }
+    .gold-accent {
+      color: #d4af37;
+    }
+    .card-hover {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -5px rgba(15, 41, 74, 0.08), 0 8px 10px -6px rgba(15, 41, 74, 0.04);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-900 selection:text-white">
+
+  <!-- 顶部导航栏 -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg ocean-gradient flex items-center justify-center text-white font-bold text-lg shadow-sm border border-sky-400/30">
+          SK
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 leading-tight">
+            SEAKING FROZEN FOOD SDN. BHD.
+          </h1>
+          <p class="text-[11px] sm:text-xs text-slate-500 font-medium">B2B 商业冷冻海鲜 · 优质肉类批发供应</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#catalog" class="hover:text-sky-900 transition">产品目录</a>
+        <a href="#about" class="hover:text-sky-900 transition">关于我们</a>
+        <a href="#contact" class="hover:text-sky-900 transition">联系与地址</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button onclick="toggleInquiryDrawer()" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#0f294a] hover:bg-[#163e6c] text-white text-xs sm:text-sm font-semibold transition shadow-sm cursor-pointer">
+          <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+          </svg>
+          <span>询价清单</span>
+          <span id="inquiry-badge" class="ml-0.5 px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-amber-400 text-slate-950 leading-none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 品牌横幅 -->
+  <section class="ocean-gradient text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-sky-200 mb-4">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            专注 B2B 商业批发 · 15年冷冻食品行业经验
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            SEAKING FROZEN FOOD <span class="gold-accent">SDN. BHD.</span>
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+            扎根柔佛新山（Johor Bahru）Kangkar Tebrau 工业区冷库基地，100% 专注 B2B 商业批发，为餐饮业、酒楼、火锅店、酒店、中央厨房及分销商提供稳定可靠的海鲜与肉类货源。
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#catalog" class="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition shadow-md">
+              浏览产品目录
+            </a>
+            <a href="https://wa.me/60177118126?text=%E6%82%A8%E5%A5%BD%20Seaking%20Frozen%20Food%EF%BC%8C%E6%88%91%E6%83%B3%E6%B4%BD%E8%B0%88%20B2B%20%E6%89%B9%E5%8F%91%E4%BE%9B%E8%B4%A7%E4%B8%8E%E6%8A%A5%E4%BB%B7%E3%80%82" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition flex items-center gap-2">
+              WhatsApp 联系询价
+            </a>
+          </div>
+        </div>
+
+        <!-- 核心实力卡片 -->
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+            <div class="text-amber-400 font-extrabold text-xl">15 年+</div>
+            <div class="text-xs text-slate-200 mt-1 font-medium">冷冻食材行业经验</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">成熟采购与品控体系</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+            <div class="text-sky-300 font-extrabold text-xl">100% B2B</div>
+            <div class="text-xs text-slate-200 mt-1 font-medium">专注商业批发供货</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">服务餐饮与分销渠道</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+            <div class="text-emerald-300 font-extrabold text-xl">-18°C</div>
+            <div class="text-xs text-slate-200 mt-1 font-medium">冷链仓储与配送</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">严守温控保障品质</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+            <div class="text-white font-extrabold text-xl">2022</div>
+            <div class="text-xs text-slate-200 mt-1 font-medium">柔佛新山正式运营</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Kangkar Tebrau 冷库</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品目录区 -->
+  <section id="catalog" class="border-b border-slate-200">
+    <div class="bg-white border-b border-slate-200 sticky top-16 z-30 shadow-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
+        <div class="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0" id="category-tabs">
+          <button data-cat="all" class="cat-btn active px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#0f294a] text-white transition cursor-pointer whitespace-nowrap">全部产品 (All)</button>
+          <button data-cat="seafood" class="cat-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">冷冻海鲜 (Seafood)</button>
+          <button data-cat="meat" class="cat-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">优质肉类 (Meat)</button>
+        </div>
+
+        <div class="relative w-full sm:w-72">
+          <input id="search-input" type="text" placeholder="搜索品名、英文名、货号或规格..." class="w-full pl-9 pr-4 py-1.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-800 focus:bg-white transition" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex items-center justify-between mb-6">
+        <p class="text-xs sm:text-sm text-slate-500">
+          当前显示 <span id="product-count" class="font-bold text-slate-900">0</span> 款批发商品（点击“加入询价清单”后可一键发送至 WhatsApp 洽谈）
+        </p>
+      </div>
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </main>
+  </section>
+
+  <!-- 关于我们（在此统一说明清真认证） -->
+  <section id="about" class="bg-white py-14 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-800">About Us · 公司简介</span>
+          <h3 class="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900">
+            扎根柔佛新山，以 15 年行业经验服务 B2B 冷冻食材市场
+          </h3>
+          <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <strong>SEAKING FROZEN FOOD SDN. BHD.</strong> 于 <strong>2022 年</strong> 在马来西亚柔佛新山（Johor Bahru）设立运营，冷库基地位于 Kangkar Tebrau 工业区。公司团队拥有 <strong>15 年冷冻食品行业经验</strong>，熟悉餐饮后厨与批发渠道对食材规格、持续供货及冷链安全的实际需求。
+          </p>
+          <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+            我们 <strong>100% 专注 B2B 商业批发</strong>（不设零售门市），长期为餐厅、酒楼、火锅店、酒店、中央厨房及区域经销商供应冷冻海鲜与肉类。<strong>本公司所售卖的全线产品均具备清真（Halal）认证</strong>，严格执行冷链仓储与配送标准，助力商业客户稳定备货。
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-100">
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">15 年行业经验</h4>
+              <p class="text-xs text-slate-500 mt-1">经验丰富的选品与供应链管理，降低商业采购波动。</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">纯 B2B 批发模式</h4>
+              <p class="text-xs text-slate-500 mt-1">聚焦商业客户批量与长期供货需求，对接高效。</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">清真（Halal）认证</h4>
+              <p class="text-xs text-slate-500 mt-1">全线售卖产品均获清真认证，合规可靠。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 联系与地址卡片 -->
+        <div id="contact" class="lg:col-span-5">
+          <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800">
+            <h4 class="text-lg font-extrabold text-white">联系我们 · Contact Us</h4>
+            <p class="text-xs text-slate-400 mt-1">欢迎商业客户联系洽谈批发合作与产品详情</p>
+
+            <div class="mt-6 space-y-4 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-amber-400 font-bold">JB</div>
+                <div>
+                  <div class="text-xs text-slate-400">冷库与办公地址</div>
+                  <div class="font-medium text-slate-100 mt-0.5 leading-snug">
+                    6 & 8, Jalan Sri Purnama 2,<br>Kawasan Perindustrian Kangkar Tebrau,<br>81100 Johor Bahru, Johor.
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-emerald-400 font-bold">WA</div>
+                <div>
+                  <div class="text-xs text-slate-400">电话 / WhatsApp</div>
+                  <a href="tel:+60177118126" class="font-bold text-base text-white hover:text-amber-300 transition mt-0.5 block">
+                    017-711 8126
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-sky-400 font-bold">@</div>
+                <div>
+                  <div class="text-xs text-slate-400">电子邮箱</div>
+                  <a href="mailto:kee.seaking@gmail.com" class="font-medium text-slate-100 hover:text-amber-300 transition mt-0.5 block">
+                    kee.seaking@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-white/10">
+              <a href="https://wa.me/60177118126?text=%E6%82%A8%E5%A5%BD%20Seaking%20Frozen%20Food%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E8%B4%B5%E5%8F%B8%E7%9A%84%20B2B%20%E5%86%B7%E5%86%BB%E9%A3%9F%E5%93%81%E6%89%B9%E5%8F%91%E4%BA%A7%E5%93%81%E3%80%82" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition shadow-md">
+                立即通过 WhatsApp 联系 (017-711 8126)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-slate-950 text-slate-400 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div class="text-slate-300 font-semibold">
+        © 2022–2026 SEAKING FROZEN FOOD SDN. BHD. All Rights Reserved.
+      </div>
+      <div>Johor Bahru, Johor · 100% B2B Frozen Seafood & Meat Wholesale</div>
+    </div>
+  </footer>
+
+  <!-- 侧边询价清单抽屉 -->
+  <div id="inquiry-drawer" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleInquiryDrawer()"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-slate-200 flex items-center justify-between ocean-gradient text-white">
+        <div>
+          <h3 class="font-bold text-base">B2B 询价清单 (Inquiry List)</h3>
+          <p class="text-xs text-sky-200 mt-0.5">选好感兴趣的产品后可直接发送至 WhatsApp</p>
+        </div>
+        <button onclick="toggleInquiryDrawer()" class="p-1.5 rounded-lg hover:bg-white/10 text-white cursor-pointer" aria-label="关闭询价清单">✕</button>
+      </div>
+      <div id="inquiry-items" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-2.5">
+        <button onclick="sendWhatsAppInquiry()" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition shadow-sm cursor-pointer">
+          发送清单至 WhatsApp (017-711 8126)
+        </button>
+        <div class="flex gap-2">
+          <button onclick="copyInquiryText()" class="flex-1 py-2 px-3 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-xs transition cursor-pointer">
+            复制文字清单
+          </button>
+          <button onclick="clearInquiry()" class="py-2 px-3 rounded-lg border border-slate-300 text-slate-500 hover:bg-slate-100 text-xs font-medium transition cursor-pointer">
+            清空
+          </button>
+        </div>
+        <p id="copy-feedback" class="text-center text-xs text-emerald-700 font-semibold hidden">已成功复制询价内容！</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 样板产品数据（待您提供真实产品清单后替换此数组即可）
+    const products = [
+      {
+        id: "SF-001",
+        category: "seafood",
+        categoryLabel: "冷冻海鲜",
+        nameZh: "急冻去壳白虾仁 (IQF)",
+        nameEn: "Vannamei Prawn Meat",
+        packing: "1kg × 10 packs / ctn",
+        origin: "马来西亚 / 越南",
+        storage: "-18°C 冷冻",
+        tag: "热销推荐"
+      },
+      {
+        id: "SF-002",
+        category: "seafood",
+        categoryLabel: "冷冻海鲜",
+        nameZh: "挪威三文鱼柳 (带皮)",
+        nameEn: "Norwegian Salmon Fillet",
+        packing: "1.5kg - 2.0kg / pc",
+        origin: "挪威",
+        storage: "-18°C 冷冻",
+        tag: "餐饮首选"
+      },
+      {
+        id: "SF-003",
+        category: "seafood",
+        categoryLabel: "冷冻海鲜",
+        nameZh: "精选苏东圈 / 鱿鱼圈",
+        nameEn: "Frozen Squid Ring",
+        packing: "1kg × 10 packs / ctn",
+        origin: "中国 / 印度",
+        storage: "-18°C 冷冻",
+        tag: "常备现货"
+      },
+      {
+        id: "MT-101",
+        category: "meat",
+        categoryLabel: "优质肉类",
+        nameZh: "去骨鸡腿扒",
+        nameEn: "Boneless Chicken Leg",
+        packing: "2kg × 6 packs / ctn",
+        origin: "泰国 / 巴西",
+        storage: "-18°C 冷冻",
+        tag: "批发常供"
+      },
+      {
+        id: "MT-102",
+        category: "meat",
+        categoryLabel: "优质肉类",
+        nameZh: "澳洲肥牛卷",
+        nameEn: "Australian Beef Slice",
+        packing: "500g × 20 trays / ctn",
+        origin: "澳大利亚",
+        storage: "-18°C 冷冻",
+        tag: "火锅专供"
+      },
+      {
+        id: "MT-103",
+        category: "meat",
+        categoryLabel: "优质肉类",
+        nameZh: "新西兰精选羊肉片",
+        nameEn: "New Zealand Lamb Slice",
+        packing: "500g × 20 trays / ctn",
+        origin: "新西兰",
+        storage: "-18°C 冷冻",
+        tag: "稳定供应"
+      }
+    ];
+
+    let activeCategory = "all";
+    let searchQuery = "";
+    let inquiryList = [];
+
+    function renderProducts() {
+      const grid = document.getElementById("product-grid");
+      const filtered = products.filter(p => {
+        const matchCat = activeCategory === "all" || p.category === activeCategory;
+        const q = searchQuery.toLowerCase().trim();
+        const matchSearch = !q ||
+          p.nameZh.toLowerCase().includes(q) ||
+          p.nameEn.toLowerCase().includes(q) ||
+          p.id.toLowerCase().includes(q) ||
+          p.packing.toLowerCase().includes(q) ||
+          p.origin.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      document.getElementById("product-count").textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+            <p class="text-slate-500 font-medium">未找到匹配的冷冻产品</p>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const isAdded = inquiryList.includes(p.id);
+        const bgStyle = p.category === "seafood"
+          ? "from-sky-950 via-sky-900 to-cyan-800"
+          : "from-stone-900 via-rose-950 to-amber-900";
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden card-hover flex flex-col">
+            <div class="relative h-36 bg-gradient-to-br ${bgStyle} p-4 flex flex-col justify-between text-white">
+              <div class="flex justify-between items-start gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-black/35 backdrop-blur-xs">${p.id}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/95 text-slate-900">${p.tag}</span>
+              </div>
+              <div class="text-xs font-medium text-white/85">${p.categoryLabel} · ${p.storage}</div>
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-bold text-base text-slate-900 leading-snug">${p.nameZh}</h3>
+              <p class="text-xs text-slate-500 font-medium mt-0.5">${p.nameEn}</p>
+              <div class="mt-4 pt-3.5 border-t border-slate-100 space-y-2 text-xs text-slate-600 flex-1">
+                <div class="flex justify-between gap-2">
+                  <span class="text-slate-400 shrink-0">包装规格</span>
+                  <span class="font-semibold text-slate-800 text-right">${p.packing}</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slate-400 shrink-0">原产地</span>
+                  <span class="font-medium text-slate-700 text-right">${p.origin}</span>
+                </div>
+              </div>
+              <button onclick="toggleInquiry('${p.id}')" class="mt-5 w-full py-2.5 px-4 rounded-xl text-xs font-bold transition cursor-pointer ${isAdded ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-[#0f294a] hover:bg-[#163e6c] text-white'}">
+                ${isAdded ? '✓ 已加入询价清单' : '+ 加入询价清单'}
+              </button>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function toggleInquiry(id) {
+      const idx = inquiryList.indexOf(id);
+      if (idx > -1) {
+        inquiryList.splice(idx, 1);
+      } else {
+        inquiryList.push(id);
+      }
+      updateInquiryUI();
+      renderProducts();
+    }
+
+    function updateInquiryUI() {
+      document.getElementById("inquiry-badge").textContent = inquiryList.length;
+      const container = document.getElementById("inquiry-items");
+      if (inquiryList.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-slate-400 text-sm">
+            暂未选择任何商品<br>
+            <span class="text-xs">点击产品卡片上的“+ 加入询价清单”即可汇总</span>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = inquiryList.map(id => {
+        const p = products.find(item => item.id === id);
+        if (!p) return "";
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-[11px] font-bold text-sky-800">${p.id}</div>
+              <div class="text-sm font-bold text-slate-900">${p.nameZh}</div>
+              <div class="text-xs text-slate-500">${p.packing}</div>
+            </div>
+            <button onclick="toggleInquiry('${p.id}')" class="text-xs text-rose-600 hover:text-rose-700 font-semibold cursor-pointer shrink-0">
+              移除
+            </button>
+          </div>`;
+      }).join("");
+    }
+
+    function buildInquiryMessage() {
+      const lines = ["您好 SEAKING FROZEN FOOD SDN. BHD.，我想洽谈以下 B2B 批发产品："];
+      inquiryList.forEach((id, i) => {
+        const p = products.find(item => item.id === id);
+        if (p) {
+          lines.push(`${i + 1}. [${p.id}] ${p.nameZh} (${p.nameEn}) - 规格：${p.packing}`);
+        }
+      });
+      return lines.join("\n");
+    }
+
+    function sendWhatsAppInquiry() {
+      if (inquiryList.length === 0) {
+        alert("请先在产品目录中加入至少一项商品。");
+        return;
+      }
+      const text = encodeURIComponent(buildInquiryMessage());
+      window.open(`https://wa.me/60177118126?text=${text}`, "_blank", "noopener,noreferrer");
+    }
+
+    function copyInquiryText() {
+      if (inquiryList.length === 0) {
+        alert("请先在产品目录中加入至少一项商品。");
+        return;
+      }
+      const msg = buildInquiryMessage();
+      navigator.clipboard?.writeText(msg).then(() => {
+        const fb = document.getElementById("copy-feedback");
+        fb.classList.remove("hidden");
+        setTimeout(() => fb.classList.add("hidden"), 2500);
+      }).catch(() => {
+        alert("复制失败，请手动复制：\n\n" + msg);
+      });
+    }
+
+    function clearInquiry() {
+      inquiryList = [];
+      updateInquiryUI();
+      renderProducts();
+    }
+
+    function toggleInquiryDrawer() {
+      document.getElementById("inquiry-drawer").classList.toggle("hidden");
+    }
+
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach(b => {
+          b.classList.remove("bg-[#0f294a]", "text-white", "active");
+          b.classList.add("bg-slate-100", "text-slate-600");
+        });
+        btn.classList.remove("bg-slate-100", "text-slate-600");
+        btn.classList.add("bg-[#0f294a]", "text-white", "active");
+        activeCategory = btn.dataset.cat;
+        renderProducts();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    renderProducts();
+    updateInquiryUI();
+  </script>
+</body>
+</html>
