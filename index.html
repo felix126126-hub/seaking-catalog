@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEAKING FROZEN FOOD SDN. BHD. | B2B 商业冷冻与干货批发</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans SC', sans-serif;
+      background-color: #f4f7f9;
+      color: #0f172a;
+      scroll-behavior: smooth;
+    }
+    .hero-bg {
+      background-color: #06253b;
+      background-image:
+        linear-gradient(90deg, rgba(6, 28, 46, 0.88) 0%, rgba(6, 28, 46, 0.65) 48%, rgba(6, 28, 46, 0.15) 100%),
+        url('hero-banner.jpeg');
+      background-size: cover;
+      background-position: right center;
+    }
+    .brand-gradient {
+      background: linear-gradient(135deg, #06253b 0%, #0d5c66 60%, #128088 100%);
+    }
+    .gold-text {
+      color: #e6c15a;
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #e6c15a 0%, #d4a635 100%);
+    }
+    .gold-btn:hover {
+      background: linear-gradient(135deg, #f0d073 0%, #dfb443 100%);
+    }
+    .card-hover {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 26px -8px rgba(6, 37, 59, 0.12), 0 6px 10px -4px rgba(13, 92, 102, 0.08);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#0d5c66] selection:text-white">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="h-11 sm:h-12 px-2 rounded-xl bg-[#1bb1b1] flex items-center justify-center shadow-xs overflow-hidden shrink-0 border border-teal-600/20">
+          <img src="logo.jpg" alt="SEAKING FROZEN FOOD" class="h-9 sm:h-10 w-auto object-contain"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="hidden items-center font-extrabold text-white tracking-wide text-sm">
+            SEA<span class="gold-text">KING</span>
+          </span>
+        </div>
+        <div class="hidden sm:block truncate">
+          <div class="text-sm font-extrabold tracking-tight text-slate-900 leading-tight truncate">
+            SEAKING FROZEN FOOD SDN. BHD.
+          </div>
+          <div class="text-[11px] text-teal-800 font-semibold" data-i18n="nav_sub">
+            B2B 商业冷冻与干货食品批发
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#catalog" class="hover:text-[#0d5c66] transition" data-i18n="nav_catalog">产品目录</a>
+        <a href="#about" class="hover:text-[#0d5c66] transition" data-i18n="nav_about">关于我们</a>
+        <a href="#contact" class="hover:text-[#0d5c66] transition" data-i18n="nav_contact">联系与导航</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="lang-toggle" onclick="toggleLanguage()" class="px-3 py-2 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-bold text-slate-700 transition cursor-pointer">
+          EN / 中文
+        </button>
+
+        <button onclick="toggleInquiryDrawer()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg brand-gradient text-white text-xs sm:text-sm font-semibold transition shadow-sm hover:opacity-95 cursor-pointer">
+          <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+          </svg>
+          <span class="hidden sm:inline" data-i18n="nav_inquiry">询价清单</span>
+          <span id="inquiry-badge" class="px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-[#e6c15a] text-slate-950 leading-none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-bg text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-xs font-semibold text-teal-100 mb-5">
+          <span class="w-2 h-2 rounded-full bg-[#e6c15a]"></span>
+          <span data-i18n="hero_badge">专注 B2B 商业批发 · 15年冷冻食品行业经验</span>
+        </div>
+
+        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight md:whitespace-nowrap">
+          SEAKING FROZEN FOOD <span class="gold-text">SDN. BHD.</span>
+        </h1>
+
+        <p class="mt-4 text-sm sm:text-base text-slate-100/90 max-w-2xl leading-relaxed" data-i18n="hero_desc">
+          扎根柔佛新山 Kangkar Tebrau 工业区冷库基地，100% 专注 B2B 商业批发。为餐厅、酒楼、火锅店、酒店、中央厨房及分销商提供稳定可靠的海鲜、肉类、加工食材与餐饮干货。
+        </p>
+
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#catalog" class="px-6 py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-sm transition shadow-lg">
+            <span data-i18n="hero_cta_catalog">浏览产品目录</span>
+          </a>
+          <a href="https://wa.me/60177118126" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white font-semibold text-sm transition">
+            WhatsApp: KEE (017-711 8126)
+          </a>
+          <a href="https://wa.me/60177969660" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white font-semibold text-sm transition">
+            WhatsApp: BENNY (017-796 9660)
+          </a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
+          <div class="bg-slate-950/45 backdrop-blur-md border border-white/15 rounded-xl px-4 py-3">
+            <div class="gold-text font-extrabold text-xl">15+</div>
+            <div class="text-xs text-teal-50 font-semibold mt-0.5" data-i18n="stat_exp_title">年行业经验</div>
+          </div>
+          <div class="bg-slate-950/45 backdrop-blur-md border border-white/15 rounded-xl px-4 py-3">
+            <div class="text-teal-200 font-extrabold text-xl">100%</div>
+            <div class="text-xs text-teal-50 font-semibold mt-0.5" data-i18n="stat_b2b_title">纯 B2B 批发</div>
+          </div>
+          <div class="bg-slate-950/45 backdrop-blur-md border border-white/15 rounded-xl px-4 py-3">
+            <div class="text-emerald-300 font-extrabold text-xl">HALAL</div>
+            <div class="text-xs text-teal-50 font-semibold mt-0.5" data-i18n="stat_halal_title">清真认证</div>
+          </div>
+          <div class="bg-slate-950/45 backdrop-blur-md border border-white/15 rounded-xl px-4 py-3">
+            <div class="text-sky-200 font-extrabold text-xl">-18°C</div>
+            <div class="text-xs text-teal-50 font-semibold mt-0.5" data-i18n="stat_cold_title">全程冷链仓储</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="border-b border-slate-200/80">
+    <div class="bg-white border-b border-slate-200 sticky top-16 sm:top-20 z-30 shadow-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
+        <div class="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0" id="category-tabs">
+          <button data-cat="all" class="cat-btn active px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#0d5c66] text-white transition cursor-pointer whitespace-nowrap" data-i18n="cat_all">全部产品</button>
+          <button data-cat="chicken" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Chicken</button>
+          <button data-cat="fish" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Fish</button>
+          <button data-cat="prawn" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Prawn</button>
+          <button data-cat="beef" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Beef</button>
+          <button data-cat="lamb" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Lamb</button>
+          <button data-cat="shell" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Shell</button>
+          <button data-cat="squid" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Squid</button>
+          <button data-cat="chicken_processed" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Chicken Processed</button>
+          <button data-cat="seafood_processed" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Seafood Processed</button>
+          <button data-cat="mccain" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Brand McCain</button>
+          <button data-cat="lady_choice" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Brand Lady's Choice</button>
+          <button data-cat="knorr" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Brand Knorr</button>
+          <button data-cat="swiss_bear" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Brand Swiss Bear</button>
+          <button data-cat="pacific_west" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Brand Pacific West</button>
+          <button data-cat="figo_mushroom" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Figo & Mushroom</button>
+          <button data-cat="dairy" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Dairy Products</button>
+          <button data-cat="dry_food" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Dry Food</button>
+          <button data-cat="vegetable_processed" class="cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">Vegetable Processed</button>
+        </div>
+
+        <div class="relative w-full sm:w-72 shrink-0">
+          <input id="search-input" type="text" data-i18n-placeholder="search_ph" placeholder="搜索货号、品名或单位..." class="w-full pl-9 pr-4 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0d5c66] focus:bg-white transition" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+      <div class="flex items-center justify-between mb-6">
+        <p class="text-xs sm:text-sm text-slate-600">
+          <span data-i18n="showing_prefix">当前显示</span>
+          <span id="product-count" class="font-extrabold text-[#06253b]">0</span>
+          <span data-i18n="showing_suffix">款批发商品（点击“加入询价清单”后可一键发送至 WhatsApp）</span>
+        </p>
+      </div>
+
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <div id="pagination" class="mt-10 flex flex-wrap items-center justify-center gap-2"></div>
+    </main>
+  </section>
+
+  <section id="about" class="bg-white py-16 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-[#0d5c66]" data-i18n="about_tag">ABOUT US · 公司简介</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight" data-i18n="about_title">
+          扎根柔佛新山，以 15 年行业经验服务 B2B 冷冻食材市场
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="about_p1">
+          SEAKING FROZEN FOOD SDN. BHD. 于 2022 年在马来西亚柔佛新山（Johor Bahru）设立运营，冷库基地位于 Kangkar Tebrau 工业区。公司团队拥有 15 年冷冻食品行业经验，熟悉餐饮后厨与批发渠道对食材规格、持续供货及冷链安全的实际需求。
+        </p>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="about_p2">
+          我们 100% 专注 B2B 商业批发（不设零售门市），长期为餐厅、酒楼、火锅店、酒店、中央厨房及区域经销商供应冷冻食材与配套干货。本公司所售卖的全线产品均具备清真（Halal）认证，严格执行冷链仓储与配送标准，助力商业客户稳定备货。
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-10 h-10 rounded-xl bg-[#0d5c66]/10 text-[#0d5c66] flex items-center justify-center font-extrabold text-sm">15Y</div>
+          <h3 class="mt-4 font-bold text-slate-900 text-base" data-i18n="feat_1_title">15 年行业经验</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed" data-i18n="feat_1_desc">经验丰富的选品与供应链管理，降低商业采购波动。</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-10 h-10 rounded-xl bg-[#0d5c66]/10 text-[#0d5c66] flex items-center justify-center font-extrabold text-sm">B2B</div>
+          <h3 class="mt-4 font-bold text-slate-900 text-base" data-i18n="feat_2_title">纯 B2B 批发模式</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed" data-i18n="feat_2_desc">聚焦商业客户批量与长期供货需求，专人快速对接。</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-extrabold text-xs">HALAL</div>
+          <h3 class="mt-4 font-bold text-slate-900 text-base" data-i18n="feat_3_title">清真（Halal）认证</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed" data-i18n="feat_3_desc">全线售卖产品均获清真认证，商业采购更安心合规。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 bg-[#f4f7f9]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 brand-gradient text-white rounded-3xl p-7 sm:p-9 shadow-xl flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest gold-text" data-i18n="contact_tag">CONTACT US</span>
+            <h3 class="mt-2 text-2xl font-extrabold" data-i18n="contact_title">联系我们与冷库地址</h3>
+            <p class="text-xs sm:text-sm text-teal-100/85 mt-1" data-i18n="contact_sub">欢迎商业客户通过 WhatsApp 或电话洽谈批发合作</p>
+
+            <div class="mt-7 space-y-5 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 gold-text font-extrabold text-xs">JB</div>
+                <div>
+                  <div class="text-xs text-teal-200" data-i18n="contact_addr_label">冷库与办公地址</div>
+                  <div class="font-semibold text-white mt-0.5 leading-relaxed">
+                    6 & 8, Jalan Sri Purnama 2,<br>
+                    Kawasan Perindustrian Kangkar Tebrau,<br>
+                    81100 Johor Bahru, Johor.
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-emerald-300 font-extrabold text-xs">WA</div>
+                <div class="space-y-2.5 w-full">
+                  <div class="text-xs text-teal-200" data-i18n="contact_phone_label">电话 / WhatsApp 专线</div>
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/10">
+                    <div>
+                      <div class="text-[11px] gold-text font-bold">KEE</div>
+                      <a href="tel:+60177118126" class="font-bold text-white hover:text-amber-200">017-711 8126</a>
+                    </div>
+                    <a href="https://wa.me/60177118126" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition">
+                      WhatsApp
+                    </a>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/10">
+                    <div>
+                      <div class="text-[11px] gold-text font-bold">BENNY</div>
+                      <a href="tel:+60177969660" class="font-bold text-white hover:text-amber-200">017-796 9660</a>
+                    </div>
+                    <a href="https://wa.me/60177969660" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition">
+                      WhatsApp
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-sky-200 font-extrabold text-sm">@</div>
+                <div>
+                  <div class="text-xs text-teal-200" data-i18n="contact_email_label">电子邮箱</div>
+                  <a href="mailto:kee.seaking@gmail.com" class="font-semibold text-white hover:text-amber-200 mt-0.5 block">
+                    kee.seaking@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-5 border-t border-white/15 grid grid-cols-2 gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=6+%26+8+Jalan+Sri+Purnama+2+Kawasan+Perindustrian+Kangkar+Tebrau+81100+Johor+Bahru" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs text-center transition shadow-md">
+              Google Maps 导航
+            </a>
+            <a href="https://waze.com/ul?q=6%20%26%208%20Jalan%20Sri%20Purnama%202%20Kangkar%20Tebrau%2081100%20Johor%20Bahru" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs text-center transition">
+              Waze 导航
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-3xl p-3 shadow-lg border border-slate-200 overflow-hidden flex flex-col">
+          <div class="w-full h-80 sm:h-full min-h-[340px] rounded-2xl overflow-hidden">
+            <iframe
+              title="SEAKING FROZEN FOOD Location"
+              src="https://maps.google.com/maps?q=SEAKING+FROZEN+FOOD+SDN+BHD+6+Jalan+Sri+Purnama+2+Kangkar+Tebrau+81100+Johor+Bahru&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#06253b] text-slate-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div class="font-extrabold text-white tracking-wide">
+        SEA<span class="gold-text">KING</span> FROZEN FOOD SDN. BHD.
+      </div>
+      <div class="text-slate-400">© 2022–2026 All Rights Reserved · Johor Bahru, Johor</div>
+    </div>
+  </footer>
+
+  <div id="inquiry-drawer" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleInquiryDrawer()"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-slate-200 flex items-center justify-between brand-gradient text-white">
+        <div>
+          <h3 class="font-bold text-base" data-i18n="drawer_title">B2B 询价清单</h3>
+          <p class="text-xs text-teal-100 mt-0.5" data-i18n="drawer_sub">选择发送给 KEE 或 BENNY 洽谈批发报价</p>
+        </div>
+        <button onclick="toggleInquiryDrawer()" class="p-1.5 rounded-lg hover:bg-white/10 text-white cursor-pointer">✕</button>
+      </div>
+      <div id="inquiry-items" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-2.5">
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="sendWhatsAppInquiry('60177118126')" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition shadow-sm cursor-pointer">
+            发给 KEE<br><span class="font-normal opacity-90">017-711 8126</span>
+          </button>
+          <button onclick="sendWhatsAppInquiry('60177969660')" class="py-2.5 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs transition shadow-sm cursor-pointer">
+            发给 BENNY<br><span class="font-normal opacity-90">017-796 9660</span>
+          </button>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="copyInquiryText()" class="flex-1 py-2 px-3 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-xs transition cursor-pointer" data-i18n="drawer_copy">
+            复制文字清单
+          </button>
+          <button onclick="clearInquiry()" class="py-2 px-3 rounded-lg border border-slate-300 text-slate-500 hover:bg-slate-100 text-xs font-medium transition cursor-pointer" data-i18n="drawer_clear">
+            清空
+          </button>
+        </div>
+        <p id="copy-feedback" class="text-center text-xs text-emerald-700 font-semibold hidden" data-i18n="drawer_copied">已成功复制询价内容！</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      // 1. Chicken
+      { group: "chicken", itemCode: "61CBB-2-12", name: "CHICKEN BREAST MEAT (BB) 鸡胸肉(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61CARCASS-KG", name: "CHICKEN CARCASS 鸡骨(10KG/BAG)", packing: "KG" },
+      { group: "chicken", itemCode: "61CCP-2-12", name: "CHICKEN CHOP THAI 8PC鸡扒(2KG X 6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61DD-CD-2-12", name: "CHICKEN DRUMSTICK 140-160GM 鸡腿(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61CFT-2-12", name: "CHICKEN FEET 鸡脚(2KG/PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61CFL-2-12", name: "CHICKEN FILLET 鸡柳 (2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61CBL-2-12", name: "CHICKEN LEG BONELESS (BL) 鸡腿肉(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61OLY-PCS", name: "CHICKEN OLD LAYER 老母鸡 BY NOS", packing: "NO" },
+      { group: "chicken", itemCode: "61AMD-CS-2-12", name: "CHICKEN SKIN (BODY) 鸡皮(2KG X 6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61SC6/800-2-14", name: "CHICKEN SPRING 600-800GM 童子鸡(1NOS X 10PKT)", packing: "NO" },
+      { group: "chicken", itemCode: "61AS-KG", name: "CHICKEN SUPER 全鸡 BY KG", packing: "KG" },
+      { group: "chicken", itemCode: "61CWL-2-12", name: "CHICKEN WHOLE LEG 6/8PCS 鸡全腿(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61PTS-AK-1-12", name: "CHICKEN MINCE 鸡肉粹(1KG X 12PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61DD-CWS-2-12", name: "AYAMADU 3 JOINT CHICKEN WING XL 鸡翅膀(2KG X 6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61AMD-CCP-10P-2-16", name: "AYAMADU CHICKEN CHOP (10PCS)鸡扒(10PC X 2KG X 8PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61AMD-CCP-8P-2-16", name: "AYAMADU CHICKEN CHOP 8PCS 鸡扒(8PC X 2KG X 8PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61AMD-CDRM-1-12", name: "AYAMADU CHICKEN DRUMMET 小鸡腿(1KGX12PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61AMD-QTL-2-12", name: "AYAMADU CHICKEN QUARTER LEG 300-350GM 鸡全腿带骨(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61DD-CTG2-12-", name: "AYAMADU CHICKEN THIGH 180-200GM 鸡尾(2KGX6PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61AMD-CMJW-1-12", name: "AYAMADU MID JOINT WING 鸡中翅(1KGX12PKT)", packing: "PKT" },
+      { group: "chicken", itemCode: "61BLK-PCS", name: "CHICKEN BLACK 400-500GM 黑鸡 BY NOS", packing: "NO" },
+      { group: "chicken", itemCode: "65SMDB-KG-A", name: "SMOKE D BREAST 烟熏胸肉 BY KG", packing: "KG" },
+
+      // 2. Fish
+      { group: "fish", itemCode: "1FBTO-KG", name: "FISH FILLET BUTTER OIL FISH - BY KG", packing: "KG" },
+      { group: "fish", itemCode: "1FDF300UP-6-4G", name: "FISH FILLET DORRY 300GM UP 40%GZ 多利鱼肉 (6KG/CTN)", packing: "CTN" },
+      { group: "fish", itemCode: "1FDF300UP-10-5G", name: "FISH FILLET DORRY 300GM UP 5%GZ 多利鱼肉(10KG/CTN)", packing: "CTN" },
+      { group: "fish", itemCode: "1FDR-800(9344)-FK", name: "FISH FILLET DORRY 多利鱼片 (800GM X 10PKT)", packing: "CTN" },
+      { group: "fish", itemCode: "1FPF300UP-6-40G", name: "FISH FILLET PERCH 300GM UP 50%GZ (6KG/CTN)", packing: "CTN" },
+      { group: "fish", itemCode: "1SXPT-1-10YU", name: "FISH PATIN SLICED CUBE 多利切块40%GZ (1KG X 10PKT)", packing: "PKT" },
+      { group: "fish", itemCode: "1FTLP-5-A-3G", name: "FISH FILLET TILAPIA 5/7 IVP 35%GZ 罗非鱼肉 (5KG/BOX)", packing: "KG" },
+      { group: "fish", itemCode: "1FTM-KG", name: "FISH FILLET TOMAN W.SKIN 多曼鱼肉- BY KG", packing: "KG" },
+      { group: "fish", itemCode: "1FTMS-500-20", name: "FISH TOMAN SLICE 多曼鱼切片(500GM X 20PKT)", packing: "PKT" },
+      { group: "fish", itemCode: "1FSM-TRIC-KG", name: "FISH FILLET SALMON W.SKIN 三文鱼肉 BY KG", packing: "KG" },
+      { group: "fish", itemCode: "1FSKP4/600-10", name: "FISH FILLET SIAKAP 400/600GM 金目鲈鱼肉(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "1FSB-550-20-FK", name: "FISH FILLET SABA MACKEREL 5PCS 鲭鱼肉(500GM X 20PKT)", packing: "PKT" },
+      { group: "fish", itemCode: "1FUNAGI-KG", name: "FISH JAPANESE UNAGI KABAYAKI (50P) 炭烧鳗鱼 BY KG (2X5KG)", packing: "KG" },
+      { group: "fish", itemCode: "11BE3/400-10-A", name: "FISH BAWAL EMAS 300/400GM 金昌(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "11BH2/300-10-A", name: "FISH BAWAL HITAM 200/300GM AA 黑昌(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "11L6/8-10-A", name: "FISH BIG EYE@LOLONG 6/8PCS 大眼(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "11C4/6-10-A", name: "FISH CENCARU 4/6PCS 硬尾(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "11KB810-10/-B", name: "FISH KEMBONG 8/10PCS 甘丰鱼(10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "11SY6/8-10-A", name: "FISH SELAYANG 6/8PCS 吊景 (10KG/CTN)", packing: "KG" },
+      { group: "fish", itemCode: "10SM-ATLANTIC-KG", name: "FISH SALMON ATLANTIC/CHILE 三文鱼 BY KG", packing: "KG" },
+      { group: "fish", itemCode: "1HSM-200-10-A", name: "FISH SALMON HEAD 三文鱼头 (1PCS/PKT)", packing: "PKT" },
+      { group: "fish", itemCode: "11SHISAMO-170-30-A", name: "FISH SHISAMO 多春鱼 (+/-170GM X 30PACK)", packing: "PKT" },
+
+      // 3. Prawn
+      { group: "prawn", itemCode: "20UK-1-10", name: "PRAWN HEAD@KEPALA 虾头 (2KG/PKT)", packing: "KG" },
+      { group: "prawn", itemCode: "21UDY-1-12", name: "PRAWN YABBY 30/50 小龙虾(1KG X 12PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21LB4/500-KG", name: "PRAWN - LOBSTER 4/500GM 龙虾 BY KG", packing: "KG" },
+      { group: "prawn", itemCode: "21LB5/600-KG", name: "PRAWN - LOBSTER 5/600GM 龙虾 BY KG", packing: "KG" },
+      { group: "prawn", itemCode: "21LB6/700-KG", name: "PRAWN - LOBSTER 6/700GM 龙虾 BY KG", packing: "KG" },
+      { group: "prawn", itemCode: "21UDG-U5-10-KG", name: "PRAWN SCAMPI U5 大头虾 BY KG", packing: "KG" },
+      { group: "prawn", itemCode: "22PD2630-1-10/-YU", name: "PRAWN MEAT PD (IQF) 26/30虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD31/40-1-10-YU", name: "PRAWN MEAT PD (IQF) 31/40虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD41/50-1-10-YU", name: "PRAWN MEAT PD (IQF) 41/50虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD5160-1-10/-YU", name: "PRAWN MEAT PD (IQF) 51/60虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD6170-1-10/-YU", name: "PRAWN MEAT PD (IQF) 61/70虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD71/90-1-10-YU", name: "PRAWN MEAT PD (IQF) 71/90虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD91/120-1-10-YU", name: "PRAWN MEAT PD (IQF) 91/120虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD1/200-1-10-YU", name: "PRAWN MEAT PD (IQF) 100/200虾球 (1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "22PD1/200-1-20BLK", name: "PRAWN MEAT SEA (BLK) 20%GZ海虾肉(500G X 20PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO21/25-1-10-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 21/25凤尾虾球 (1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO26/30-1-10-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 26/30 凤尾虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO31/40-1-10-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 31/40凤尾虾球(1KGX10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO41/50-1-10-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 41/50凤尾虾球(1KGX10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO51/60-1-10-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 51/60凤尾虾球(1KGX10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "23PTO6170-1-10/-YU", name: "PRAWN MEAT W.TAIL PTO (IQF) 61/70凤尾虾球(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UL21/25-1-10-FK", name: "PRAWN SEA 21/2535%GZ 海明虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UL26/30-1-10-FK", name: "PRAWN SEA 26/3035%GZ 海明虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UL3140-1-10/-FK", name: "PRAWN SEA 31/4035%GZ 海明虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UL41/50-1-10-FK", name: "PRAWN SEA 41/5035%GZ 海明虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT810-1-10/", name: "PRAWN TIGER 8/10 30%GZ 老虎虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT13/15-1-10", name: "PRAWN TIGER 13/15 30%GZ 老虎虾(1KGX10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT16/20-1-10FK", name: "PRAWN TIGER 16/20 35%GZ 老虎虾(1KGX 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT21/25-1-10FK", name: "PRAWN TIGER 21/25 30%GZ 老虎虾(1KGX 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT26/30-1-10FK", name: "PRAWN TIGER 26/30 30%GZ 老虎虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT31/40-1-10-FK", name: "PRAWN TIGER 31/40 30%GZ 老虎虾(1KGX 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UDT41/50-1-10FK", name: "PRAWN TIGER 41/50 30%GZ 老虎虾(1KGX 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD21/25-1-10-FK", name: "PRAWN VANAMEI HOSO 21/2535%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD26/30-1-10-FK", name: "PRAWN VANAMEI HOSO 26/30 35%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD31/40-1-10-FK", name: "PRAWN VANAMEI HOSO 31/4035%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD41/50-1-10-FK", name: "PRAWN VANAMEI HOSO 41/50 35%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD51/60-1-10-FK", name: "PRAWN VANAMEI HOSO 51/60 35%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21UD61/70-1-10-FK", name: "PRAWN VANAMEI HOSO 61/7035%GZ 白虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21CPV26/30-1-10", name: "PRAWN COOKED TIGER 26/30 30%GZ 老虎熟虾(1KG X 10PKT)", packing: "PKT" },
+      { group: "prawn", itemCode: "21CPV31/40-1-10", name: "PRAWN COOKED TIGER 31/40 30%GZ 老虎熟虾(1KG X 10PKT)", packing: "CTN" },
+      { group: "prawn", itemCode: "21CPV41/50-1-10", name: "PRAWN COOKED TIGER 41/50 30%GZ 老虎熟虾(1KG X 10PKT)", packing: "PKT" },
+
+      // 4. Beef
+      { group: "beef", itemCode: "63BFT-KG-AUS", name: "BEEF AUST - FEET/牛脚 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "63B-OMASUM-KG", name: "BEEF AUST/NZ OMASUM", packing: "KG" },
+      { group: "beef", itemCode: "63BSTL-KG-AU/NZ", name: "BEEF AUST@NZ STRIPLOIN 西冷 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62BTDL31-20-IN", name: "BEEF INDIAN TENDERLOIN (31) 牛柳 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62BTS141-20-IN", name: "BEEF INDIAN TOPSIDE (41) 牛臀 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62B67-CR-20-IN", name: "BEEF INDIAN CUBEROLL (67) BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62B45-RS-20-IN", name: "BEEF INDIAN RUMPSTEAK (45) BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62B60-SHK-KG", name: "BEEF INDIAN SHANK (60) 牛腱 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62B11-18KG-IN", name: "BEEF INDIAN SLICE (11) 牛肉 (900GM X 20PKT)", packing: "KG" },
+      { group: "beef", itemCode: "62B46-STL-KG", name: "BEEF INDIAN STRIPLOIN (46) 西冷 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62B09-TDN-KG", name: "BEEF INDIAN TENDON (09) 牛筋 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62BTRI-C-IN-KG", name: "BEEF INDIAN TRIPE COOKED/PERUT 牛肚 (5KG/PKT)", packing: "KG" },
+      { group: "beef", itemCode: "62B46-STL-20-IN", name: "BEEF INDIAN STRIPLOIN (46) 西冷 BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62BMB-KG", name: "BEEF MARROW BONE - BY KG", packing: "KG" },
+      { group: "beef", itemCode: "63BMTQ-STL-KG", name: "BEEF MELTIQUE STRIPLOIN - BY KG", packing: "KG" },
+      { group: "beef", itemCode: "63BSP-PC-KG", name: "BEEF SHORT PLATE - BY KG", packing: "KG" },
+      { group: "beef", itemCode: "63BSR-BI-PC-KG", name: "BEEF SHORT RIB BONE IN PREMIUM CHOICE- BY KG", packing: "KG" },
+      { group: "beef", itemCode: "63BSR-BL-PC-KG", name: "BEEF SHORT RIB BONELESS PREMIUM CHOICE - BY KG", packing: "KG" },
+      { group: "beef", itemCode: "62BRE-KG-BRZ", name: "BRAZIL RIB EYE", packing: "KG" },
+      { group: "beef", itemCode: "62BTDN-KG-BRZ", name: "BRAZIL TENDON (MINERVA)", packing: "KG" },
+
+      // 5. Lamb
+      { group: "lamb", itemCode: "64LA-LC-KG", name: "LAMB CHOP (NZ) 羊小排切片 BY KG", packing: "KG" },
+      { group: "lamb", itemCode: "64LA-FB-KG", name: "LAMB FLAP BONE IN AUST羊腩排 BY KG", packing: "KG" },
+      { group: "lamb", itemCode: "64LA-BL-KG", name: "LAMB LEG BONELESS AUST 羊腿肉 BY KG", packing: "KG" },
+      { group: "lamb", itemCode: "64LA-SHANK-KG", name: "LAMB SHANK 羊小腿肉 BY KG", packing: "KG" },
+      { group: "lamb", itemCode: "64LA-LS-KG", name: "LAMB SHOULDER (NZ) 羊肩肉切片 BY KG", packing: "KG" },
+      { group: "lamb", itemCode: "64LM-BL-KG", name: "MUTTON LEG BONELESS (AUST) BY KG", packing: "KG" },
+
+      // 6. Shell
+      { group: "shell", itemCode: "42CM-500-10FK", name: "CRAB MEAT 蟹肉(+/-500GM/PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41KT150/200-8", name: "CRAB FLOWER 150-200GM 花蟹(8KG/CTN)", packing: "KG" },
+      { group: "shell", itemCode: "41KT100150-8/", name: "CRAB FLOWER 100-150GM 花蟹(8KG/CTN)", packing: "KG" },
+      { group: "shell", itemCode: "41KTSC-60/130GM-KG", name: "CRAB SOFT SKIN 100/120GM 软壳蟹 BY KG", packing: "KG" },
+      { group: "shell", itemCode: "41ABL-H20-1-10", name: "ABALONE HALF SHELL 鲍鱼(20PCS/1KG/PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41HF-OYSTER-10OZ", name: "OYSTER HALF SHELL 10OZ 生蚝(120PCS/CTN)", packing: "PC" },
+      { group: "shell", itemCode: "420TM1-10IQF-", name: "OYSTER MEAT 9/11 蚝肉(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42IK-BLOOD-500-20", name: "ISI KERANG DARAH 血蛤肉 (450GM X 50PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42IK-1-10-YU4", name: "ISI KERANG IQF 300/500毛蛤(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41BBC810-1-10FK/", name: "BAMBOO CLAM 8/10竹滩(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41LA-ASR-500-20(9133)", name: "CLAMS JAPANESE@LALA ASARI 20/30 日本花啦(500GX20PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41LA-31/40-500-10", name: "CLAMS JAPANESE@LALA ASARI 30/40 日本花啦(500GX20PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42CLAM-M-500-20", name: "CLAMS MEAT 啦啦肉 (500GX20PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41MS-BLACK-1-10", name: "MUSSEL BLACK 40/50贻贝(1KG X 10 PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41MS-H-1-10", name: "MUSSEL HALF SHELL BLUE 8/10 半壳黑蚝(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41MS-H-800-12", name: "MUSSEL HALF SHELL NZ 半壳青蚝 (800GM X 12PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42MS2/300-1-10-2G", name: "MUSSEL MEAT@ISI KUPANG 200/300 彩峦肉(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41SCL-H-40/50-500-20", name: "SCALLOP HALF SHELL (PINK) 40/50 半壳扇贝(500GX20PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41SCL-H-910-1-10FK/", name: "SCALLOP HALF SHELL WHITE (9/10CM) 半壳扇贝(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "41SCL-H-8/9-1-10FK", name: "SCALLOP HALF SHELL WHITE 8/9半壳扇贝(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42SCL-HT100150-1-10/", name: "SCALLOP HOTATE@BOILED 80/100 熟带子 (1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42SCL-W2030-1-10/", name: "SCALLOP MEAT WHITE 20/30 带子肉 (1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "42SCL-W3140-1-10/", name: "SCALLOP MEAT WHITE 31/40 带子肉(1KG X 10PKT)", packing: "PKT" },
+      { group: "shell", itemCode: "F4SCS", name: "SEA CUCUMBER 海参 BY KG", packing: "KG" },
+
+      // 7. Squid
+      { group: "squid", itemCode: "32CTF-1-10", name: "CUTTLEFISH BABY 60/80 CLEAN 小墨斗(1KG X 10PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "32OTP-1-10FK", name: "OCTOPUS BABY 小八爪鱼(1KG X 10PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "F3STGM", name: "SOTONG KEMBANG 吊片", packing: "KG" },
+      { group: "squid", itemCode: "31STGA3/6-2-12", name: "SQUID A 3/6PCS@8/10IN' 沙中 (2KG X 6PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "31STGB610-2-12/", name: "SQUID B 6/10PCS@6/8IN' 沙中 (2KG X 6PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "32STGFLO-1-10YU4", name: "SQUID FLOWER 60%GZ沙中花 (1KG X 10PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "32STGRING-1-10YU", name: "SQUID RING W.SKIN 60%GZ 苏东圈(1KG X 10PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "32STG-TTC-1-10", name: "SQUID TENTACLES 苏东须(1KG X 10PKT)", packing: "PKT" },
+      { group: "squid", itemCode: "32STGU10-1-10YU", name: "SQUID TUBE U10 50%GZ沙中筒(1KG X 10PKT)", packing: "PKT" },
+
+      // 8. Chicken Processed
+      { group: "chicken_processed", itemCode: "82AD-CCT-800-12", name: "AD CHICKEN COCKTAIL (800GM X 12PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82AD-CML-500-20", name: "AD CHICKEN MEATLOAF PLAIN 鸡肉火腿片(500GM X 20PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82AMD-JCS-8P-15", name: "AYAMADU JUMBO CHICKEN SAUSAGE 8PCS (800G X 15PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82AMD-SWA-300-24", name: "AYAMADU SANDWICH AYAM (300GM X 24PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82JM-NAT-1-12", name: "AYAMADU HONEY CHIC TEMPURA NUGGET (1KG X 10PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82AMD-CFHN-300-32", name: "AYAMADU CHICKEN FRANK HONEY (300GM X 32PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82AMD-CPC-1-10", name: "AYAMADU CHICKEN POPCORN 爆米鸡(1KG X 10KG)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82JM-CFS-270-32", name: "JIMAT CHICKEN FRANKFURTER SMOKED (270GM X 32PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82JM-CFS-30P-12", name: "JIMAT CHICKEN FRANKFURTER SMOKED (30PCS X 12PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82NP-CCF-300-32", name: "NUTRIPLUS CHEESE CHICKEN FRANKFURTER (300GM X 32PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82NP-CCT-CH-450-24", name: "NUTRIPLUS CHICKEN CHEESE COCKTAIL (450G X 24PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82NP-NAT-ORI-800-12", name: "NUTRIPLUS TEMPURA CHICKEN NUGGET ORIGINAL (800GM X 12PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82RL-BBD-800-18", name: "RAMLY BEBOLA DAGING (800GM X 18PKT)", packing: "PKT" },
+      { group: "chicken_processed", itemCode: "82RL-BA-70-36", name: "RAMLY BURGER AYAM 70GM (36PKT/CTN)", packing: "PKT" },
+
+      // 9. Seafood Processed
+      { group: "seafood_processed", itemCode: "71HS-AB-300-20", name: "ABALONE SLICE 贵妃鲍鱼片(300GM X 20PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "7GL-SPORI-150-30", name: "SHRIMP PASTE ORIGINAL 虾滑(150GMX30PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "81SH-FBGR-30-12", name: "SAHIR-FISH MINI BURGER (30PCS X 12PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "81KK-CCFB-10P-90", name: "STARFISH CHICKEN FISH BALL (10PCS/PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "81KK-FN-200-25", name: "STARFISH FISH NOODLE 鱼面(200GM × 25PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "81KK-FFK-500-24", name: "STARFISH FRIED FISH CAKE 炸鱼饼(500GM X24PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "87ZSF-V-500G-30", name: "VEGETABLE SHARK FIN 斋鱼翅(500GMX 30PKT)", packing: "PKT" },
+      { group: "seafood_processed", itemCode: "42EBIKO-500-20", name: "EBIKO 鱼子酱(500GM X 20PKT)", packing: "PKT" },
+
+      // 10. Brand McCain
+      { group: "mccain", itemCode: "87MC-BPOR-2LB-8", name: "MCCAIN BREADED ONION RING 洋葱圈(907GM X 8PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "PRE OD 024", name: "MCCAIN LIEGE SUGAR WAFFLES (24PC X 900GM)", packing: "CTN" },
+      { group: "mccain", itemCode: "PRE OD 025", name: "MCCAIN CRISP MOZZARELLA STICKS (1.13KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "PRE OD 026", name: "MCCAIN STEAK FRIES 3/8 X 3/4 薯条(2.27KGX6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "PRE OD 027", name: "MCCAIN ORIGINAL CHOICE 3/8\" STRAIGHT CUT 薯条(2KGX6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "89MC-FFSS-2-12", name: "MCCAIN ORIGINAL CHOICE 1/4\" SHOESTRING 薯条(2KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-SWTP-2.5LBS-6", name: "MCCAIN HARVEST SWEET POTATO XL 5/16 SC (1.13KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-RB-SPWDG-5LB-6", name: "MCCAIN REDSTONE BATTERED 8 CUT SPICY WEDGES (2.27KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-UWDG-5LB-6", name: "MCCAIN ULTIMATE WEDGES 薯角(2.27KGX6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-RB-FSPIRAL-4LB-6", name: "MCCAIN REDSTONE SPIRALS FRIED SKIN ON (1.81KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-SMILE-4LB-6", name: "MCCAIN SMILES (1.82KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-TATERT-5LB-6", name: "MCCAIN TATER TOTS (2.27KG X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-TPHB-5LB-6", name: "MCCAIN TRAINGLE POTATOPATTIES HASHBROWN (5LB X 6PKT)", packing: "PKT" },
+      { group: "mccain", itemCode: "87MC-GCHB-10P-12", name: "MCCAIN GOLDEN CRISP HASHBROWN (10PCS X 12PKT)", packing: "PKT" },
+
+      // 11. Brand Lady's Choice
+      { group: "lady_choice", itemCode: "C05LD-REAL-MAYO-3L-4", name: "LADY'S CHOICE REAL MAYONNAISE (4 X 3LIT)", packing: "TUB" },
+      { group: "lady_choice", itemCode: "C05LD-COLESLAW-3L-4", name: "LADY'S CHOICE COLESLAW (4 X 3LIT)", packing: "TUB" },
+      { group: "lady_choice", itemCode: "C05LD-TARTAR-3L-4", name: "LADY'S CHOICE TARTAR SAUCE (4 X 3LIT)", packing: "TUB" },
+      { group: "lady_choice", itemCode: "C05LD-TH-ISL-2.5L-6", name: "LADY'S CHOICE THOUSAND ISLAND (4 X 3LIT)", packing: "PKT" },
+      { group: "lady_choice", itemCode: "C05LD-MY-MAGIC-3L-4", name: "LADY'S CHOICE MAYO MAGIC (3LTR X 4PKT)", packing: "PKT" },
+      { group: "lady_choice", itemCode: "PRE OD 001", name: "LADY'S CHOICE MAYO BURGER (4 X 3KG)", packing: "PKT" },
+
+      // 12. Brand Knorr
+      { group: "knorr", itemCode: "PRE OD 002", name: "KNORR CONCENTRATED CHICKEN STOCK (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "C10KNORR-PATI-1KG-8", name: "KNORR PROFESSIONAL CHICKEN STOCK (1KG X 8PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 003", name: "KNORR PROFESSIONAL CHICKEN FLAV SEASONING (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 004", name: "KNORR HK RECIPE CHICKEN SEASONING (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 005", name: "KNORR CHICKEN SEASONING NO ADDED MSG (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 006", name: "KNORR PROFESSIONAL PASTI SEDAP ALL IN ONE SEASONING (600GM X 12 PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 007", name: "KNORR PROFESSIONAL PASTI SEDAP AYAM ALL IN ONE SEASONING (500GM X 12 PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 008", name: "KNORR IKAN BILIS SEASONING POWDER (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 009", name: "KNORR PROFESSIONAL BEEF STOCK PASTE (1.5KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 010", name: "KNORR PROFESSIONAL TOM YAM PASTE (1.5KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 011", name: "KNORR PROFESSIONAL AROMAT SEASONING (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 012", name: "KNORR PROFESSIONAL VEGETARIAN SEASONING (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 013", name: "KNORR PROFESSIONAL LIME FLAVOURED POWDER (400GM X 12PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 014", name: "KNORR ITALIAN HERB PASTE (1.5KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "C10KNORRCBNR--750GM-6", name: "KNORR CARBONARA SUACE MIX (750GM X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "C10KNORR-SDB-1KG-6", name: "KNORR PROFESSIONAL DEMI GLACE BROWN SAUCE MIX (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 015", name: "KNORR PROFESSIONAL INSTANT CHICKEN GRAVY MIX (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 016", name: "KNORR BARBECUE SAUCE HICKORY SMOKE (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 017", name: "KNORR PRONTO ITALIAN TOMATO SAUCE (2KG X 6)", packing: "PKT" },
+      { group: "knorr", itemCode: "C10KNORR-GSE-800GM-6", name: "KNORR PROFESSIONAL GOLDEN SALTED EGG POWDER (800GM X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 018", name: "KNORR ROCK SUGAR HONEY SAUCE (3KG X 4)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 019", name: "KNORR PROFESSIONAL SMOKY GRILL SAUCE (1KG X 12PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 020", name: "KNORR LEMON & HERBS SAUCE (2LIT X 6)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 021", name: "KNORR SPARE RIB SAUCE (2LIT X 6)", packing: "PKT" },
+      { group: "knorr", itemCode: "C10KNORR-SCOM-1KG-6", name: "KNORR PROFESSIONAL SOUP CREAM OF MUSHROOM (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 022", name: "KNORR PROFESSIONAL SOUP CREAM OF CHICKEN (1KG X 6PKT)", packing: "PKT" },
+      { group: "knorr", itemCode: "PRE OD 023", name: "KNORR POTATO FLAKES 2KG", packing: "PKT" },
+
+      // 13. Brand Swiss Bear
+      { group: "swiss_bear", itemCode: "C05SB-MAYO-3LTR-4", name: "SWISS BEAR MAYONNAISE (3LTR X 4TUB)", packing: "TUB" },
+      { group: "swiss_bear", itemCode: "C05SB-COLESLAW-3L-4", name: "SWISS BEAR COLESLAW (3LTR X 4TUB)", packing: "TUB" },
+      { group: "swiss_bear", itemCode: "C05SB-TARTAR-3L-4", name: "SWISS BEAR TARTAR SAUCE (3LTR X 4TUB)", packing: "TUB" },
+      { group: "swiss_bear", itemCode: "C05SB-TSL-3L-4", name: "SWISS BEAR THOUSAND ISLAND SAUCE (3LIT X 4TUB)", packing: "TUB" },
+      { group: "swiss_bear", itemCode: "C05SBLTMAYO--3L-4", name: "SWISS BEAR LIGHT MAYO (3LTR X 4PKT)", packing: "PKT" },
+      { group: "swiss_bear", itemCode: "C05SB-BPS-1KG-12", name: "SWISS BEAR BLACK PEPPER SAUCE (1KG X 12PKT)", packing: "PKT" },
+      { group: "swiss_bear", itemCode: "C05SB-NACHOC-1-12", name: "SWISS BEAR NACHO CHEESE (1KG X 12PKT)", packing: "PKT" },
+      { group: "swiss_bear", itemCode: "C05SB-SPKR-1-12", name: "SWISS BEAR SPICY KOREAN BBQ SAUCE (1KG X 12PKT)", packing: "PKT" },
+      { group: "swiss_bear", itemCode: "C05SB-CS-SACHET-9GM", name: "SWISS BEAR CHILI SAUCE SACHET (9GM X 1000PKT)", packing: "CTN" },
+      { group: "swiss_bear", itemCode: "C05SB-TMTK-SACHET-9GM", name: "SWISS BEAR TOMATO KETCHUP SACHET (9GM X 1000PKT)", packing: "CTN" },
+
+      // 14. Brand Pacific West
+      { group: "pacific_west", itemCode: "81PW-TFF-85G-3.4KG", name: "PW TEMPURA FISH FILLET (85GM X 40PCS)", packing: "CTN" },
+      { group: "pacific_west", itemCode: "81PW-TFF-115G-3.45KG", name: "PW TEMPURA FISH FILLET (115GM X 30PCS)", packing: "CTN" },
+      { group: "pacific_west", itemCode: "81PW-FSANDW-620-10", name: "PW FISH SANDWICH (620GM X 10PKT)", packing: "PKT" },
+      { group: "pacific_west", itemCode: "81PW-SB-CSP-SQUID-1-5", name: "PW SUBI CRUNCKY SPCED SQUID (1KG X 5PKT)", packing: "PKT" },
+      { group: "pacific_west", itemCode: "81PW-TFC(S)-1-4", name: "PW TEMPURA FISH COCKTAIL S (1KG X 4PKT)", packing: "PKT" },
+      { group: "pacific_west", itemCode: "81PW-TN-SQUIDR-1-5", name: "PW TEMPURA NATURAL SQUID RING (1KG X 5PKT)", packing: "PKT" },
+      { group: "pacific_west", itemCode: "81PW-TPD-BPRAWN-1-6", name: "PW TORPEDO BREADED PRAWN (1KG X 6PKT)", packing: "PKT" },
+
+      // 15. Figo & Mushroom
+      { group: "figo_mushroom", itemCode: "81FG-SFT-500-20", name: "FIGO SEAFOOD TOFU 海鲜豆腐(500GM X20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-CT-500-20(8525)", name: "FIGO CHEESE TOFU 芝士豆腐(500GM X 20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-FFB-1-10", name: "FIGO FRIED FISH BALL 炸鱼丸 (1KG X 10PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-LLB-300-20", name: "FIGO LOTUS LEAF BUN 荷叶包(300GM X 20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-MMT-PLAIN-180-24", name: "FIGO MINI MANTOU PLAIN 馒头 (180GM X 24PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-DM-SHIRMP-15P-25", name: "FIGO SHRIMP DIM SUM 15PCS (270GM X 25PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81FG-CS-500-30", name: "FIGO CHICKEN SLICED 鸡肉火腿片(500GM X 30PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-SFT-500-20", name: "MUSHROOM SEAFOOD TOUFU 海鲜豆腐(500GMX 20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-SSNC-270-24", name: "MUSHROOM STEAMBOAT SNOW CRAB (270GM X 24 PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-CST-250-40(9416)", name: "MUSHROOM CRAB STICK 蟹柳 (250GM X 40PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-CFS-1-12", name: "MUSHROOM CRAB FLAVOURED STICK 蟹棒(1KG X 12PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-CFN-500-20", name: "MUSHROOM CRAB FLAVOURED NUGGET 北海翅(500GM X 20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-BC-500-20", name: "QL BIG CHIKUWA (500GM X 20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-VFB-500-20", name: "MUSHROOM VEGIE FISH BALL 海鲜菜丸(500GMX20PKT)", packing: "PKT" },
+      { group: "figo_mushroom", itemCode: "81QL-FBS-500-20(9629)", name: "MUSHROOM WHITE FISH BALL 白鱼丸 (500GM X 20PKT)", packing: "PKT" },
+
+      // 16. Dairy Products
+      { group: "dairy", itemCode: "89EMB-BSC-1-8", name: "EMBORG BURGER SLICES COLOUR 84PCS 芝士片(1.033KG X 8PKT)", packing: "PKT" },
+      { group: "dairy", itemCode: "89LTR-PMSC-2KG-6", name: "LATTERIA GRATED PARMESAN CHEESE (2KG X 6PKT)", packing: "PKT" },
+      { group: "dairy", itemCode: "89LTR-SHCC-2KG-6", name: "LATTERIA SHREDDED CHEDDAR CHEESE (2KG X 6PKT)", packing: "PKT" },
+      { group: "dairy", itemCode: "89LTR-SHMZC-2KG-6", name: "LATTERIA SHREDDED MOZZARELLA CHEESE (2KG X 6PKT)", packing: "PKT" },
+
+      // 17. Dry Food
+      { group: "dry_food", itemCode: "C03ARM-SCORI-3KG-7", name: "AROMA ALL PURPOSE SEASONED CRISPY FLOUR ORIGINAL (3KG X 7PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C03SB-BCR-WHITE-10KG", name: "BON CHEF BREAD CRUMB WHITE 面包糠 10KG", packing: "BAG" },
+      { group: "dry_food", itemCode: "C04VRNLI-SP-500GM-20", name: "GOLDA SPAGHETTI 意大利面 (500G X 20PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C04SLV-SP-500GM-20", name: "SELVA SPAGHETTI 意大利面 (500GM X 20PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C04BRL-SP-1KG-15", name: "BARILLA SPAGHETTI (N5) 意大利面(1KG X 15PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C82SPRT-TP-2.2KG-6", name: "NOVA TOMATO PASTE (2.22KG X 6TIN)", packing: "TIN" },
+      { group: "dry_food", itemCode: "C82SC-PT-2.5KG-6", name: "SICA PEELED TOMATAOES 2.5KG", packing: "TIN" },
+      { group: "dry_food", itemCode: "C82SC-FCT-4.05KG-6", name: "SICA FINELY CHOPPED TOMATOES 4.05KG", packing: "TIN" },
+      { group: "dry_food", itemCode: "C81BLB-CLT-1.88KG-6", name: "BUMBLE BEE CHUNK LIGHT TUNA IN SOYA BEAN OIL (1.88KG X 6)", packing: "TIN" },
+      { group: "dry_food", itemCode: "C81LGT-TC-1.85KG-6", name: "LA GUSTO TUNA CHUCK IN SOYBEAN OIL (1.85KG X 6)", packing: "TIN" },
+      { group: "dry_food", itemCode: "C51KB-SC-POUCH-1KG-12", name: "KIMBALL CHILLI SAUCE POUCH (1KG X 12PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C51KB-TMTS-POUCH-1KG-12", name: "KIMBALL TOMATO SAUCE POUCH (1KG X 12PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "C02LVT-OOP-5L-4", name: "POMACE OLIVE OIL 橄榄油 5LTR", packing: "BTL" },
+      { group: "dry_food", itemCode: "B5WF-SAMURAI-500GM-5", name: "SAMURAI KATSUO BUSHI 柴鱼片(500GM X 5PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "E21PL-OD-1KG-10", name: "OREGANO DRIED 1KG", packing: "PKT" },
+      { group: "dry_food", itemCode: "E21PL-PP-500GM-30", name: "PAPRIKA POWDER (500GM X 30PKT)", packing: "PKT" },
+      { group: "dry_food", itemCode: "E21PL-TD-500GM-20", name: "THYME DRIED 1KG", packing: "PKT" },
+
+      // 18. Vegetable Processed
+      { group: "vegetable_processed", itemCode: "87ZEMAMAME-500-20", name: "EDAMAME 毛豆(400GX25PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87ZMV-1-10", name: "MEGA FRESH MIX VEGETABLES 杂豆 (1KG X 10PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89DN-KK-20P-10", name: "KARIPAP KENTANG 20PCS 咖喱饺(800GMX 10PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89LTS-FFSS-2-12", name: "FARM FRITES FINEST SHOESTRING 7MM 薯条(2KG X 6PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89LTS-FFSC-2-12", name: "FARM FRITES FINEST STRAIGHT CUT 10MM 薯条(2KGX6PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89HT-FFCC-1-12", name: "HOTATOES FRENCH FRIED CRINCKLE CUT 薯条 (1KG X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89HT-FFSS-1-12", name: "HOTATOES FRENCH FRIED SHOESTRING 薯条 (1KG X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "89HT-FFSC1-12-", name: "HOTATOES FRENCH FRIED STRAIGHT CUT (1KG X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87LW-SNCC-D24-2.5KG-4", name: "LAMB WESTON SEASONED CRISS CUT (2.5KG X 4PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87KW-RP-25P-8", name: "KAWAN PARATHA (25PCS X 8PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87KW-PFPS '8-5P-12", name: "KAWAN PUFF PASTRY SQUARE 8' (5PCS X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87KW-SWPB-1-12", name: "KAWAN SWEET POTATO BALL 100PCS (1KG X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87KW-TTL'10-ORI-12P-12", name: "KAWAN TORTILLA10\" ORI (12PCS X 12PKT)", packing: "PKT" },
+      { group: "vegetable_processed", itemCode: "87KW-TTL'8-ORI-8P-20", name: "KAWAN TORTILLA8\" ORI (8PCS X 20PKT)", packing: "PKT" }
+    ];
+
+    const i18n = {
+      zh: {
+        nav_sub: "B2B 商业冷冻与干货食品批发",
+        nav_catalog: "产品目录",
+        nav_about: "关于我们",
+        nav_contact: "联系与导航",
+        nav_inquiry: "询价清单",
+        hero_badge: "专注 B2B 商业批发 · 15年冷冻食品行业经验",
+        hero_desc: "扎根柔佛新山 Kangkar Tebrau 工业区冷库基地，100% 专注 B2B 商业批发。为餐厅、酒楼、火锅店、酒店、中央厨房及分销商提供稳定可靠的海鲜、肉类、加工食材与餐饮干货。",
+        hero_cta_catalog: "浏览产品目录",
+        stat_exp_title: "年行业经验",
+        stat_b2b_title: "纯 B2B 批发",
+        stat_halal_title: "清真认证",
+        stat_cold_title: "全程冷链仓储",
+        cat_all: "全部产品",
+        search_ph: "搜索货号、品名或单位...",
+        showing_prefix: "当前显示",
+        showing_suffix: "款批发商品（点击“加入询价清单”后可一键发送至 WhatsApp）",
+        unit_label: "单位",
+        btn_add: "+ 加入询价清单",
+        btn_added: "✓ 已加入询价清单",
+        no_match: "未找到匹配的产品",
+        prev_page: "上一页",
+        next_page: "下一页",
+        about_tag: "ABOUT US · 公司简介",
+        about_title: "扎根柔佛新山，以 15 年行业经验服务 B2B 冷冻食材市场",
+        about_p1: "SEAKING FROZEN FOOD SDN. BHD. 于 2022 年在马来西亚柔佛新山（Johor Bahru）设立运营，冷库基地位于 Kangkar Tebrau 工业区。公司团队拥有 15 年冷冻食品行业经验，熟悉餐饮后厨与批发渠道对食材规格、持续供货及冷链安全的实际需求。",
+        about_p2: "我们 100% 专注 B2B 商业批发（不设零售门市），长期为餐厅、酒楼、火锅店、酒店、中央厨房及区域经销商供应冷冻食材与配套干货。本公司所售卖的全线产品均具备清真（Halal）认证，严格执行冷链仓储与配送标准，助力商业客户稳定备货。",
+        feat_1_title: "15 年行业经验",
+        feat_1_desc: "经验丰富的选品与供应链管理，降低商业采购波动。",
+        feat_2_title: "纯 B2B 批发模式",
+        feat_2_desc: "聚焦商业客户批量与长期供货需求，专人快速对接。",
+        feat_3_title: "清真（Halal）认证",
+        feat_3_desc: "全线售卖产品均获清真认证，商业采购更安心合规。",
+        contact_tag: "CONTACT US",
+        contact_title: "联系我们与冷库地址",
+        contact_sub: "欢迎商业客户通过 WhatsApp 或电话洽谈批发合作",
+        contact_addr_label: "冷库与办公地址",
+        contact_phone_label: "电话 / WhatsApp 专线",
+        contact_email_label: "电子邮箱",
+        drawer_title: "B2B 询价清单",
+        drawer_sub: "选择发送给 KEE 或 BENNY 洽谈批发报价",
+        drawer_empty: "暂未选择任何商品",
+        drawer_empty_sub: "点击产品卡片上的“+ 加入询价清单”即可汇总",
+        drawer_remove: "移除",
+        drawer_copy: "复制文字清单",
+        drawer_clear: "清空",
+        drawer_copied: "已成功复制询价内容！",
+        wa_intro: "您好 SEAKING FROZEN FOOD SDN. BHD.，我想洽谈以下 B2B 批发产品："
+      },
+      en: {
+        nav_sub: "B2B Frozen & Dry Food Wholesale",
+        nav_catalog: "Catalog",
+        nav_about: "About Us",
+        nav_contact: "Contact & Map",
+        nav_inquiry: "Inquiry List",
+        hero_badge: "100% B2B Wholesale · 15 Years Industry Experience",
+        hero_desc: "Based in Kangkar Tebrau Industrial Park, Johor Bahru, we supply restaurants, hotpot outlets, hotels, central kitchens, and distributors with reliable frozen seafood, meats, processed foods, and dry goods.",
+        hero_cta_catalog: "Browse Catalog",
+        stat_exp_title: "Years Experience",
+        stat_b2b_title: "B2B Wholesale",
+        stat_halal_title: "Halal Certified",
+        stat_cold_title: "Cold Chain Storage",
+        cat_all: "All Products",
+        search_ph: "Search code, name or UOM...",
+        showing_prefix: "Showing",
+        showing_suffix: "wholesale items (add to inquiry list & send via WhatsApp)",
+        unit_label: "UOM",
+        btn_add: "+ Add to Inquiry",
+        btn_added: "✓ Added to Inquiry",
+        no_match: "No matching products found",
+        prev_page: "Prev",
+        next_page: "Next",
+        about_tag: "ABOUT US",
+        about_title: "Rooted in Johor Bahru, Serving B2B Foodservice with 15 Years of Experience",
+        about_p1: "SEAKING FROZEN FOOD SDN. BHD. was established in 2022 in Johor Bahru, operating from our cold room facility in Kangkar Tebrau Industrial Park. Backed by 15 years of frozen food industry experience, we understand commercial kitchen standards and supply continuity.",
+        about_p2: "We focus 100% on B2B wholesale (no retail outlet), supplying restaurants, hotels, central kitchens, and regional distributors. All products sold by our company are Halal certified with strict cold-chain handling.",
+        feat_1_title: "15 Years Experience",
+        feat_1_desc: "Experienced sourcing and supply chain management for commercial stability.",
+        feat_2_title: "Pure B2B Wholesale",
+        feat_2_desc: "Dedicated to bulk and recurring commercial orders with responsive support.",
+        feat_3_title: "Halal Certified",
+        feat_3_desc: "Full range of products carries Halal certification for peace of mind.",
+        contact_tag: "CONTACT US",
+        contact_title: "Contact & Cold Room Location",
+        contact_sub: "Reach out via WhatsApp or phone for B2B wholesale inquiries",
+        contact_addr_label: "Warehouse & Office Address",
+        contact_phone_label: "Phone / WhatsApp",
+        contact_email_label: "Email",
+        drawer_title: "B2B Inquiry List",
+        drawer_sub: "Send directly to KEE or BENNY via WhatsApp",
+        drawer_empty: "No items selected yet",
+        drawer_empty_sub: "Click '+ Add to Inquiry' on any product card",
+        drawer_remove: "Remove",
+        drawer_copy: "Copy List",
+        drawer_clear: "Clear",
+        drawer_copied: "Inquiry list copied!",
+        wa_intro: "Hello SEAKING FROZEN FOOD SDN. BHD., I would like to inquire about the following B2B wholesale items:"
+      }
+    };
+
+    let lang = "zh";
+    let activeGroup = "all";
+    let searchQuery = "";
+    let currentPage = 1;
+    const ITEMS_PER_PAGE = 15;
+    let inquiryCodes = [];
+
+    function t(key) {
+      return i18n[lang][key] || key;
+    }
+
+    function toggleLanguage() {
+      lang = lang === "zh" ? "en" : "zh";
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        el.innerHTML = t(el.dataset.i18n);
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+        el.placeholder = t(el.dataset.i18nPlaceholder);
+      });
+      renderProducts();
+      updateInquiryUI();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("product-grid");
+      const pagination = document.getElementById("pagination");
+      const q = searchQuery.toLowerCase().trim();
+
+      const filtered = products.filter(p => {
+        const matchGroup = activeGroup === "all" || p.group === activeGroup;
+        const matchSearch = !q ||
+          p.itemCode.toLowerCase().includes(q) ||
+          p.name.toLowerCase().includes(q) ||
+          p.packing.toLowerCase().includes(q);
+        return matchGroup && matchSearch;
+      });
+
+      const totalItems = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      document.getElementById("product-count").textContent = totalItems;
+
+      if (totalItems === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+            <p class="text-slate-500 font-medium">${t("no_match")}</p>
+          </div>`;
+        pagination.innerHTML = "";
+        return;
+      }
+
+      const start = (currentPage - 1) * ITEMS_PER_PAGE;
+      const pageItems = filtered.slice(start, start + ITEMS_PER_PAGE);
+
+      grid.innerHTML = pageItems.map(p => {
+        const isAdded = inquiryCodes.includes(p.itemCode);
+        const encodedCode = encodeURIComponent(p.itemCode);
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-bold text-[#06253b] bg-slate-100 px-2.5 py-1 rounded-md border border-slate-200/70">${p.itemCode}</span>
+                <span class="text-[11px] font-bold text-teal-900 bg-teal-50 px-2.5 py-1 rounded-md border border-teal-200/70">${t("unit_label")}: ${p.packing}</span>
+              </div>
+              <h3 class="font-bold text-sm sm:text-base text-slate-900 leading-snug">
+                ${p.name}
+              </h3>
+            </div>
+            <button onclick="toggleInquiry(decodeURIComponent('${encodedCode}'))" class="mt-5 w-full py-2.5 px-4 rounded-xl text-xs font-bold transition cursor-pointer ${isAdded ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'brand-gradient hover:opacity-95 text-white shadow-xs'}">
+              ${isAdded ? t("btn_added") : t("btn_add")}
+            </button>
+          </div>`;
+      }).join("");
+
+      renderPagination(totalPages);
+    }
+
+    function renderPagination(totalPages) {
+      const pagination = document.getElementById("pagination");
+      if (totalPages <= 1) {
+        pagination.innerHTML = "";
+        return;
+      }
+
+      let html = `
+        <button onclick="goToPage(${currentPage - 1})" ${currentPage === 1 ? "disabled" : ""}
+          class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border transition ${currentPage === 1 ? "bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed" : "bg-white text-slate-700 border-slate-300 hover:bg-slate-100 cursor-pointer"}">
+          ${t("prev_page")}
+        </button>`;
+
+      for (let i = 1; i <= totalPages; i++) {
+        if (i === 1 || i === totalPages || (i >= currentPage - 1 && i <= currentPage + 1)) {
+          const isCurrent = i === currentPage;
+          html += `
+            <button onclick="goToPage(${i})"
+              class="w-9 h-9 rounded-lg text-xs sm:text-sm font-bold border transition cursor-pointer ${isCurrent ? "bg-[#0d5c66] text-white border-[#0d5c66]" : "bg-white text-slate-700 border-slate-300 hover:bg-slate-100"}">
+              ${i}
+            </button>`;
+        } else if (i === currentPage - 2 || i === currentPage + 2) {
+          html += `<span class="px-1 text-slate-400 text-sm">...</span>`;
+        }
+      }
+
+      html += `
+        <button onclick="goToPage(${currentPage + 1})" ${currentPage === totalPages ? "disabled" : ""}
+          class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border transition ${currentPage === totalPages ? "bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed" : "bg-white text-slate-700 border-slate-300 hover:bg-slate-100 cursor-pointer"}">
+          ${t("next_page")}
+        </button>`;
+
+      pagination.innerHTML = html;
+    }
+
+    function goToPage(page) {
+      currentPage = page;
+      renderProducts();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function toggleInquiry(itemCode) {
+      const pos = inquiryCodes.indexOf(itemCode);
+      if (pos > -1) {
+        inquiryCodes.splice(pos, 1);
+      } else {
+        inquiryCodes.push(itemCode);
+      }
+      updateInquiryUI();
+      renderProducts();
+    }
+
+    function updateInquiryUI() {
+      document.getElementById("inquiry-badge").textContent = inquiryCodes.length;
+      const container = document.getElementById("inquiry-items");
+      if (inquiryCodes.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-slate-400 text-sm">
+            ${t("drawer_empty")}<br>
+            <span class="text-xs">${t("drawer_empty_sub")}</span>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = inquiryCodes.map(code => {
+        const p = products.find(item => item.itemCode === code);
+        if (!p) return "";
+        const encodedCode = encodeURIComponent(p.itemCode);
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-[11px] font-bold text-[#0d5c66]">${p.itemCode} · ${p.packing}</div>
+              <div class="text-sm font-bold text-slate-900 mt-0.5">${p.name}</div>
+            </div>
+            <button onclick="toggleInquiry(decodeURIComponent('${encodedCode}'))" class="text-xs text-rose-600 hover:text-rose-700 font-semibold cursor-pointer shrink-0">
+              ${t("drawer_remove")}
+            </button>
+          </div>`;
+      }).join("");
+    }
+
+    function buildInquiryMessage() {
+      const lines = [t("wa_intro")];
+      inquiryCodes.forEach((code, i) => {
+        const p = products.find(item => item.itemCode === code);
+        if (p) {
+          lines.push(`${i + 1}. [${p.itemCode}] ${p.name} (${p.packing})`);
+        }
+      });
+      return lines.join("\n");
+    }
+
+    function sendWhatsAppInquiry(phone) {
+      if (inquiryCodes.length === 0) {
+        alert(lang === "zh" ? "请先在产品目录中加入至少一项商品。" : "Please add at least one item to your inquiry list first.");
+        return;
+      }
+      const text = encodeURIComponent(buildInquiryMessage());
+      window.open(`https://wa.me/${phone}?text=${text}`, "_blank", "noopener,noreferrer");
+    }
+
+    function copyInquiryText() {
+      if (inquiryCodes.length === 0) {
+        alert(lang === "zh" ? "请先在产品目录中加入至少一项商品。" : "Please add at least one item to your inquiry list first.");
+        return;
+      }
+      const msg = buildInquiryMessage();
+      navigator.clipboard?.writeText(msg).then(() => {
+        const fb = document.getElementById("copy-feedback");
+        fb.classList.remove("hidden");
+        setTimeout(() => fb.classList.add("hidden"), 2500);
+      }).catch(() => {
+        alert(msg);
+      });
+    }
+
+    function clearInquiry() {
+      inquiryCodes = [];
+      updateInquiryUI();
+      renderProducts();
+    }
+
+    function toggleInquiryDrawer() {
+      document.getElementById("inquiry-drawer").classList.toggle("hidden");
+    }
+
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach(b => {
+          b.classList.remove("bg-[#0d5c66]", "text-white", "active");
+          b.classList.add("bg-slate-100", "text-slate-600");
+        });
+        btn.classList.remove("bg-slate-100", "text-slate-600");
+        btn.classList.add("bg-[#0d5c66]", "text-white", "active");
+        activeGroup = btn.dataset.cat;
+        currentPage = 1;
+        renderProducts();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      currentPage = 1;
+      renderProducts();
+    });
+
+    renderProducts();
+    updateInquiryUI();
+  </script>
+</body>
+</html>
